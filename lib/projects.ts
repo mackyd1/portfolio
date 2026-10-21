@@ -24,6 +24,21 @@ export interface SmallProject {
 
 export const featuredProjects: FeaturedProject[] = [
   {
+    title: "Forge",
+    role: "Personal Project",
+    tagline: "Studying RAG by implementing it on a real codebase",
+    description:
+      "I wanted to learn retrieval-augmented generation by building it, not by reading another diagram. Forge is a small engineering workspace: point it at a local folder or a GitHub repo, and the chat answers from that code, with the files it used sitting next to the reply.",
+    problem:
+      "A model will explain a repository it has never opened, and the explanation can sound confident while citing nothing. I wanted answers that had to come from the files, and I wanted to see which step of RAG was actually doing the work.",
+    approach:
+      "The indexer walks the repo, splits files into overlapping chunks, and embeds each chunk with Gemini (768 dimensions). A question is embedded the same way, cosine similarity pulls the closest chunks into the prompt, and the reply streams back with numbered citations. Unchanged chunks keep their vectors, so a reindex only embeds what is new. That matters on the free tier, where a full re-embed blows the per-minute limit. Threads are stored in SQLite, and the app ships as a Docker image with the index and database on a volume.",
+    why:
+      "Chunking, embeddings, and retrieval stopped being vocabulary once each one was a function I could break. The part no tutorial stressed was the quota: reuse the vectors you already paid for, or the next question never gets indexed.",
+    tags: ["TypeScript", "Next.js", "RAG", "Gemini", "SQLite", "Docker"],
+    repoUrl: "https://github.com/mackyd1/forge",
+  },
+  {
     title: "SpaceAware",
     role: "Personal Project",
     tagline: "Real-time IoT audio-privacy monitor",
