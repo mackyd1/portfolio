@@ -10,9 +10,10 @@ export function Contact() {
       <h2 className="mb-4 font-sans text-4xl font-bold tracking-tight sm:text-5xl">
         Let&apos;s talk
       </h2>
-      <p className="mx-auto mb-8 max-w-lg text-[15px] leading-relaxed text-ink/80">
-        I&apos;m open to SWE internships, project collaborations, and fun ideas.
-        Whether you&apos;re hiring or just want to chat, reach out!
+      <p className="mx-auto mb-8 max-w-xl text-[15px] leading-relaxed text-ink/80">
+        I&apos;m looking for new-grad software engineering roles starting May
+        2027 — backend, platform, or applied AI, in Canada or the US. Whether
+        you&apos;re hiring or just want to chat, reach out!
       </p>
       <a
         href="mailto:minnadi@uwaterloo.ca"

@@ -19,7 +19,7 @@ const dmMono = DM_Mono({
 export const metadata: Metadata = {
   title: "Macdonald Nnadi | Software Engineer",
   description:
-    "Computer Engineering student at the University of Waterloo and software engineer building reliable full-stack systems, healthcare platforms, and developer tooling. Currently a SWE Intern at TD.",
+    "Computer Engineering student at the University of Waterloo, graduating April 2027 and available for full-time roles from May 2027. Based in Toronto, ON.",
   keywords: [
     "Macdonald Nnadi",
     "software engineer",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Macdonald Nnadi | Software Engineer",
     description:
-      "Computer Engineering student at Waterloo building reliable full-stack systems, healthcare platforms, and developer tooling.",
+      "Computer Engineering student at Waterloo, graduating April 2027 and available for new-grad SWE roles from May 2027.",
     type: "website",
   },
 };

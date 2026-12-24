@@ -14,10 +14,10 @@ export const experience: Role[] = [
     role: "Software Engineer Intern",
     period: "Sep 2026 – Dec 2026",
     location: "Toronto, ON",
-    stack: "Java · Python · Cloud Infrastructure",
+    stack: "Java · Python · Terraform · AWS",
     points: [
-      "Contributing to the virtualization and containerization of core banking services used by 95% of TD's internal dev teams, improving deployment consistency and reducing infrastructure overhead.",
-      "Supporting software delivery pipelines across enterprise platform teams to streamline service deployment and cross-team integration.",
+      "Built daily automated Python/Java access-provisioning workflows for GitHub and Copilot onboarding with idempotent execution and structured audit logging, eliminating 1+ hour/day of manual review.",
+      "Provisioned AWS infrastructure (EC2, S3, IAM) with Terraform and instrumented logging/APM via Splunk and Dynatrace for core banking services used by 95% of internal engineering teams.",
     ],
   },
   {

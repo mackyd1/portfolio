@@ -16,11 +16,12 @@ export function Hero() {
           </h1>
 
           <p className="mt-8 max-w-xl text-lg leading-relaxed text-ink/80">
-            I&apos;m a Computer Engineering student at the University of Waterloo
-            with a good chunk of co-op experience under my belt. I like building
-            reliable software, from healthcare APIs to real-time systems, and
-            I&apos;m always tinkering with something new on the side. Currently
-            a SWE Intern at TD.
+            I&apos;m a Computer Engineering student at the University of Waterloo,
+            graduating April 2027 and available for full-time roles from May
+            2027. Four co-op terms — TD, VITALL, Dozr, and Environment and
+            Climate Change Canada — building backend APIs, platform
+            infrastructure, and applied AI that ships with guardrails. Based in
+            Toronto, ON.
           </p>
 
           <div className="mt-10 flex flex-wrap items-center gap-4">

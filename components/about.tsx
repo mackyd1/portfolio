@@ -2,9 +2,10 @@ import { Section, SectionHeading } from "@/components/section";
 import { skillGroups } from "@/lib/skills";
 
 const quickFacts = [
-  "Based in Waterloo, ON",
-  "Computer Engineering @ University of Waterloo (2027)",
-  "Currently a SWE Intern at TD",
+  "Based in Toronto, ON",
+  "Computer Engineering @ University of Waterloo (graduating April 2027)",
+  "Most recently a SWE Intern at TD Bank",
+  "Open to new-grad SWE roles starting May 2027",
   "Into sports, chess, and side projects",
 ];
 
