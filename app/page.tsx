@@ -18,13 +18,13 @@ export default function Home() {
   const posts = getAllPosts().slice(0, 4);
 
   return (
-    <div className="mx-auto min-h-screen max-w-screen-xl px-6 py-12 md:px-12 md:py-20 lg:flex lg:justify-between lg:gap-4 lg:px-24 lg:py-0">
+    <div className="mx-auto min-h-screen max-w-screen-xl px-6 py-10 md:px-12 md:py-14 lg:flex lg:justify-between lg:gap-4 lg:px-24 lg:py-0">
       <Sidebar />
 
-      <main id="content" className="pt-16 lg:w-1/2 lg:py-24">
+      <main id="content" className="pt-12 lg:w-1/2 lg:py-16">
         <section
           id="about"
-          className="mb-16 scroll-mt-16 md:mb-24 lg:mb-36 lg:scroll-mt-24"
+          className="mb-16 scroll-mt-24 md:mb-24 lg:mb-36 lg:scroll-mt-28"
           aria-label="About"
         >
           <h2 className="section-heading">About</h2>
@@ -68,7 +68,7 @@ export default function Home() {
 
         <section
           id="experience"
-          className="mb-16 scroll-mt-16 md:mb-24 lg:mb-36 lg:scroll-mt-24"
+          className="mb-16 scroll-mt-24 md:mb-24 lg:mb-36 lg:scroll-mt-28"
           aria-label="Experience"
         >
           <h2 className="section-heading">Experience</h2>
@@ -106,7 +106,7 @@ export default function Home() {
 
         <section
           id="projects"
-          className="mb-16 scroll-mt-16 md:mb-24 lg:mb-36 lg:scroll-mt-24"
+          className="mb-16 scroll-mt-24 md:mb-24 lg:mb-36 lg:scroll-mt-28"
           aria-label="Projects"
         >
           <h2 className="section-heading">Projects</h2>
@@ -203,7 +203,7 @@ export default function Home() {
 
         <section
           id="blog"
-          className="mb-16 scroll-mt-16 md:mb-24 lg:mb-36 lg:scroll-mt-24"
+          className="mb-16 scroll-mt-24 md:mb-24 lg:mb-36 lg:scroll-mt-28"
           aria-label="Blog"
         >
           <h2 className="section-heading">Blog</h2>
@@ -271,19 +271,16 @@ export default function Home() {
           )}
         </section>
 
-        <footer className="max-w-md pb-16 text-sm text-slate">
-          <p>
-            Looking for new-grad roles starting May 2027. Write to{" "}
-            <a
-              href="mailto:minnadi@uwaterloo.ca"
-              className="font-medium text-slate-lightest hover:text-accent"
-            >
-              minnadi@uwaterloo.ca
-            </a>
-            .
-          </p>
-          <p className="mt-4">© {new Date().getFullYear()} Macdonald Nnadi</p>
-        </footer>
+        <p className="max-w-md pb-8 text-sm text-slate">
+          Looking for new-grad roles starting May 2027. Write to{" "}
+          <a
+            href="mailto:minnadi@uwaterloo.ca"
+            className="font-medium text-slate-lightest hover:text-accent"
+          >
+            minnadi@uwaterloo.ca
+          </a>
+          .
+        </p>
       </main>
     </div>
   );
