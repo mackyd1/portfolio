@@ -8,20 +8,15 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        bg: "#F7F4EF",
-        ink: "#1A1714",
-        accent: {
-          DEFAULT: "#C85A2A",
-          hover: "#A8481F",
-        },
-        muted: "#8A8075",
-        warm: "#E8E0D4",
-        card: "#FFFFFF",
+        navy: "#161311",
+        "navy-light": "#241f1b",
+        slate: "#b3a89c",
+        "slate-light": "#d9cfc3",
+        "slate-lightest": "#f6efe6",
+        accent: "#e39a5c",
       },
       fontFamily: {
-        sans: ["var(--font-syne)", "system-ui", "sans-serif"],
-        serif: ["var(--font-lora)", "Georgia", "serif"],
-        mono: ["var(--font-dm-mono)", "monospace"],
+        sans: ["var(--font-inter)", "system-ui", "sans-serif"],
       },
     },
   },
